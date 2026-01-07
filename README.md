@@ -1,3 +1,20 @@
+# Habitizer
+
+A task-tracking Android app developed as a 6-person group project for CSE 110.
+
+## Built With
+
+- Java
+- Android SDK
+- Android Studio
+- Gradle
+
+## Original README Contents
+
+The original contents of the README file are as below:
+
+----------
+
 Iteration 1 Velocity Calculations:
 
 List of Issues and Durations: (Issue, Expected Duration, Actual Duration):
